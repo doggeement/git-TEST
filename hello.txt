@@ -1,4 +1,6 @@
-hello git
+hello 
+this is very importantt
+this is very important
 
 
 
@@ -7,6 +9,4 @@ hello git
 
 
 
-
-
-:wq
+:w
